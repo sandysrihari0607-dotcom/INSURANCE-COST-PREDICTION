@@ -10,25 +10,25 @@ This project uses Python, Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn f
 
 **Project Objectives:**
 
-Analyze the medical insurance dataset using Exploratory Data Analysis (EDA).
+**1.**  Analyze the medical insurance dataset using Exploratory Data Analysis (EDA).
 
-Identify important factors influencing medical insurance charges.
+**2.**  Identify important factors influencing medical insurance charges.
 
-Clean and preprocess the dataset.
+**3.**  Clean and preprocess the dataset.
 
-Perform feature engineering to improve prediction performance.
+**4.**  Perform feature engineering to improve prediction performance.
 
-Build and train multiple Machine Learning regression models.
+**5.**  Build and train multiple Machine Learning regression models.
 
-Compare model performance using evaluation metrics.
+**6.**  Compare model performance using evaluation metrics.
 
-Perform hyperparameter tuning to optimize model performance.
+**7.**  Perform hyperparameter tuning to optimize model performance.
 
-Select the best-performing model.
+**8.**  Select the best-performing model.
 
-Predict insurance costs for new customer profiles.
+**9.**  Predict insurance costs for new customer profiles.
 
-Save and reload the trained Machine Learning model.
+**10.**  Save and reload the trained Machine Learning model.
 
 **Dataset Information:**
 
@@ -58,25 +58,39 @@ Joblib – Model serialization and saving
 
 **Project Workflow:**
 
-Data Collection
+ Data Collection.
 
-Data Understanding
+ Data Understanding.
 
-Data Cleaning and Preprocessing
+ Data Cleaning and Preprocessing.
 
-Exploratory Data Analysis (EDA)
+ Exploratory Data Analysis (EDA).
 
-Feature Engineering
+ Feature Engineering.
 
-Machine Learning Model Development
+ Machine Learning Model Development.
 
-Model Evaluation
+ Model Evaluation.
 
-Hyperparameter Tuning
+ Hyperparameter Tuning.
 
-Prediction and Model Selection
+ Prediction and Model Selection.
 
-Model Saving
+ Model Saving.
+
+**Models Implemented:**
+
+**1.** Linear Regression.
+
+**2.** Ridge Regression.
+
+**3.** Random Forest Regressor.
+
+**4.** Gradient Boosting Regressor.
+
+**5.** Extra Trees Regressor.
+
+**6.** Hyperparameter-Tuned Gradient Boosting Regressor.
 
 **Conclusion:**
 
