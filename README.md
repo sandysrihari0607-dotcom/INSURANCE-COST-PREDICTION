@@ -92,6 +92,16 @@ The dataset contains information about individuals and their medical insurance c
 
 - Hyperparameter-Tuned Gradient Boosting Regressor.
 
+**Model Evaluation:**
+
+**MAE (Mean Absolute Error):** Measures the average absolute difference between actual and predicted insurance costs.
+
+**RMSE (Root Mean Squared Error):** Measures prediction error while giving higher weight to larger errors.
+
+**R² Score:** Measures how well the model explains the variation in insurance charges.
+
+**5-Fold Cross-Validation:** Evaluates model stability and generalization performance.
+
 **Conclusion:**
 
 This project demonstrates the application of supervised Machine Learning techniques to predict medical insurance costs using customer demographic and lifestyle information.
