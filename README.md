@@ -38,59 +38,59 @@ The dataset contains information about individuals and their medical insurance c
 
 **Technologies & Libraries Used:**
 
-Python – Programming language
+- Python – Programming language.
 
-Google Colab – Development environment
+- Google Colab – Development environment.
 
-Jupyter Notebook – Interactive coding environment
+- Jupyter Notebook – Interactive coding environment.
 
-NumPy – Numerical computations
+- NumPy – Numerical computations.
 
-Pandas – Data manipulation and analysis
+- Pandas – Data manipulation and analysis.
 
-Matplotlib – Data visualization
+- Matplotlib – Data visualization.
 
-Seaborn – Statistical data visualization
+- Seaborn – Statistical data visualization.
 
-Scikit-learn – Machine Learning algorithms and preprocessing
+- Scikit-learn – Machine Learning algorithms and preprocessing.
 
-Joblib – Model serialization and saving
+- Joblib – Model serialization and saving.
 
 **Project Workflow:**
 
- Data Collection.
+ **1.** Data Collection.
 
- Data Understanding.
+ **2.** Data Understanding.
 
- Data Cleaning and Preprocessing.
+ **3.** Data Cleaning and Preprocessing.
 
- Exploratory Data Analysis (EDA).
+ **4.** Exploratory Data Analysis (EDA).
 
- Feature Engineering.
+ **5**. Feature Engineering.
 
- Machine Learning Model Development.
+ **6.** Machine Learning Model Development.
 
- Model Evaluation.
+ **7.** Model Evaluation.
 
- Hyperparameter Tuning.
+ **8.** Hyperparameter Tuning.
 
- Prediction and Model Selection.
+ **9.** Prediction and Model Selection.
 
- Model Saving.
+ **10.** Model Saving.
 
 **Models Implemented:**
 
-**1.** Linear Regression.
+- Linear Regression.
 
-**2.** Ridge Regression.
+- Ridge Regression.
 
-**3.** Random Forest Regressor.
+- Random Forest Regressor.
 
-**4.** Gradient Boosting Regressor.
+- Gradient Boosting Regressor.
 
-**5.** Extra Trees Regressor.
+- Extra Trees Regressor.
 
-**6.** Hyperparameter-Tuned Gradient Boosting Regressor.
+- Hyperparameter-Tuned Gradient Boosting Regressor.
 
 **Conclusion:**
 
